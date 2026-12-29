@@ -1,10 +1,10 @@
 ### Lars Müller · AI engineer for agents and automation, Düsseldorf
 
-At University Hospital Düsseldorf I build Monti, an AI early-warning system for cancer treatment. I also founded Benno, an AI agent on WhatsApp that turns voice messages into e-invoices.
+At University Hospital Düsseldorf I'm building Monti, an AI early-warning system for cancer treatment. In 2026 I founded Benno, an AI agent on WhatsApp that turns voice messages into e-invoices. AI agents write Benno's code to my specifications, and I decide what goes live. As a consultant, I bring this way of working to other companies.
 
 #### [Monti](https://monti.med.uni-duesseldorf.de) · University Hospital Düsseldorf
 
-Every three days or so, patients on intensive cancer treatment are back at the hospital for a check-up. Nobody sees what happens in between. Monti aims to replace these visits with a wristband that takes continuous readings at home. When readings drift outside a patient's personal normal range, the hospital is meant to find out sooner than it would at a check-up.
+Every three days or so, patients on intensive cancer treatment are back at the hospital for a check-up. Nobody sees what happens in between. Monti aims to replace these visits with a wristband that takes continuous readings at home. When readings drift outside a patient's personal normal range, it aims to alert the hospital sooner than a check-up would.
 
 I build the study platform and the detection system, from the model to the alert threshold. Patients in Düsseldorf and Aachen have been wearing the wristband since 2025.
 
@@ -13,6 +13,10 @@ Studies: [Frontiers in Immunology 2026](https://doi.org/10.3389/fimmu.2026.19869
 #### [Benno](https://heybenno.de) · Founder
 
 Voice message in, invoice out. Self-employed tradespeople tell Benno what they did, and it works out the line items, net and gross. It asks when something is missing and waits for a "yes" before it creates the invoice. The compliant e-invoice lands in the same chat as a PDF. Nothing to install.
+
+#### [Consulting](https://lars.ai/en/consulting) · for software teams
+
+I set up spec-driven development with your team. Your team writes the spec and decides what goes live. AI agents write and review the code. In my work, more than 3,900 pull requests came from agents in 2026. See the [workflow](https://lars.ai/en/consulting#workflow) and the [packages](https://lars.ai/en/consulting#packages).
 
 #### Projects
 
