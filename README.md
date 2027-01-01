@@ -16,18 +16,9 @@ Voice message in, invoice out. Self-employed tradespeople tell Benno what they d
 
 #### Open source
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/tnfru/speedrun-agent"><img src="https://raw.githubusercontent.com/tnfru/speedrun-agent/main/docs/run.gif" alt="The speedrun agent finishes the first level of Doom in 8.97 seconds"></a></td>
-<td width="50%"><a href="https://github.com/tnfru/trainarobot"><img src="https://raw.githubusercontent.com/tnfru/trainarobot/main/docs/images/lab.jpg" alt="Train a Robot: the lab after one minute of training, the robot drives to its goal"></a></td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/tnfru/speedrun-agent">Speedrun agent</a></b><br>A neural network plays the first level of Doom from the screen, 0.23 seconds behind the human record. It learned by reinforcement learning, without demonstrations. <a href="https://tnfru.github.io/speedrun-agent/">Watch it play in your browser</a>.</td>
-<td valign="top"><b><a href="https://github.com/tnfru/trainarobot">Train a Robot</a></b><br>A robot learns to reach its goal in your browser, and ten short lessons explain how. PPO and DQN are written in plain TypeScript. Only the optional graphics card version uses a machine learning library. <a href="https://trainarobot.run">Try it</a>.</td>
-</tr>
-</table>
-
-[Bachelor's thesis](https://github.com/tnfru/unsupervised-on-policy): in Ms. Pac-Man, my agent scored higher without the pre-training than with it. The pre-training was the whole point of the thesis.
+- [Speedrun agent](https://github.com/tnfru/speedrun-agent): a neural network plays the first level of Doom from the screen, 0.23 seconds behind the human record. [Watch it in your browser](https://tnfru.github.io/speedrun-agent/).
+- [Train a Robot](https://github.com/tnfru/trainarobot): a robot learns to reach its goal in your browser, and ten short lessons explain how. [Try it](https://trainarobot.run).
+- [Bachelor's thesis](https://github.com/tnfru/unsupervised-on-policy): in Ms. Pac-Man, my agent scored higher without the pre-training than with it. The pre-training was the whole point of the thesis.
 
 #### [Consulting](https://lars.ai/en/consulting) · for software teams
 
