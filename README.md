@@ -14,13 +14,23 @@ Studies: [Frontiers in Immunology 2026](https://doi.org/10.3389/fimmu.2026.19869
 
 Voice message in, invoice out. Self-employed tradespeople tell Benno what they did, and it works out the line items, net and gross. It asks when something is missing and waits for a "yes" before it creates the invoice. The compliant e-invoice lands in the same chat as a PDF. Nothing to install.
 
+#### Open source
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/tnfru/speedrun-agent"><img src="https://raw.githubusercontent.com/tnfru/speedrun-agent/main/docs/run.gif" alt="The speedrun agent finishes the first level of Doom in 8.97 seconds"></a></td>
+<td width="50%"><a href="https://github.com/tnfru/trainarobot"><img src="https://raw.githubusercontent.com/tnfru/trainarobot/main/docs/images/lab.jpg" alt="Train a Robot: the lab after one minute of training, the robot drives to its goal"></a></td>
+</tr>
+<tr>
+<td valign="top"><b><a href="https://github.com/tnfru/speedrun-agent">Speedrun agent</a></b><br>A neural network plays the first level of Doom from the screen, 0.23 seconds behind the human record. It learned by reinforcement learning, without demonstrations. <a href="https://tnfru.github.io/speedrun-agent/">Watch it play in your browser</a>.</td>
+<td valign="top"><b><a href="https://github.com/tnfru/trainarobot">Train a Robot</a></b><br>A robot learns to reach its goal in your browser, and ten short lessons explain how. PPO and DQN are written in plain TypeScript. Only the optional graphics card version uses a machine learning library. <a href="https://trainarobot.run">Try it</a>.</td>
+</tr>
+</table>
+
+[Bachelor's thesis](https://github.com/tnfru/unsupervised-on-policy): in Ms. Pac-Man, my agent scored higher without the pre-training than with it. The pre-training was the whole point of the thesis.
+
 #### [Consulting](https://lars.ai/en/consulting) · for software teams
 
 I set up spec-driven development with your team. Your team writes the spec and decides what goes live. AI agents write and review the code. In my work, more than 3,900 pull requests came from agents in 2026. See the [workflow](https://lars.ai/en/consulting#workflow) and the [packages](https://lars.ai/en/consulting#packages).
-
-#### Projects
-
-- [trainarobot.run](https://trainarobot.run): a robot learns to reach its goal in your browser. Ten short lessons explain reinforcement learning, from reward to generalisation.
-- [Bachelor's thesis](https://github.com/tnfru/unsupervised-on-policy): in Ms. Pac-Man, my agent scored higher without the pre-training than with it. The pre-training was the whole point of the thesis.
 
 More at **[lars.ai](https://lars.ai)** · [LinkedIn](https://www.linkedin.com/in/larsai/) · [Book a call](https://calendly.com/lars-lmueller/meet)
