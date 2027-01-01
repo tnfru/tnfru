@@ -16,9 +16,8 @@ Voice message in, invoice out. Self-employed tradespeople tell Benno what they d
 
 #### Open source
 
-- [Speedrun agent](https://github.com/tnfru/speedrun-agent): a neural network plays the first level of Doom from the screen, 0.23 seconds behind the human record. [Watch it in your browser](https://tnfru.github.io/speedrun-agent/).
 - [Train a Robot](https://github.com/tnfru/trainarobot): a robot learns to reach its goal in your browser, and ten short lessons explain how. [Try it](https://trainarobot.run).
-- [Bachelor's thesis](https://github.com/tnfru/unsupervised-on-policy): in Ms. Pac-Man, my agent scored higher without the pre-training than with it. The pre-training was the whole point of the thesis.
+- [Speedrun agent](https://github.com/tnfru/speedrun-agent): a neural network plays the first level of Doom from the screen, 0.23 seconds behind the human record. [Watch it in your browser](https://tnfru.github.io/speedrun-agent/).
 
 #### [Consulting](https://lars.ai/en/consulting) · for software teams
 
